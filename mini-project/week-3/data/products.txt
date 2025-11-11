@@ -1,0 +1,7 @@
+Beer
+Burger
+Corndog
+Iced Coffee
+Banana
+Water
+Wine

@@ -1,0 +1,28 @@
+[
+    {
+        "customer_name": "Jon Jones",
+        "customer_address": "Main Street, LONDON",
+        "customer_phone": "07987654321",
+        "courier": 2,
+        "time_ordered": "Thu Jun 19 14:30:29 2025",
+        "status": "preparing",
+        "items": "1, 3, 4"
+    },
+    {
+        "customer_name": "Tom Aspinall",
+        "customer_address": "High Street, Manchester",
+        "customer_phone": "02084598765",
+        "courier": 1,
+        "time_ordered": "Thu Jun 19 18:00:14 2025",
+        "status": "preparing",
+        "items": "2, 4"
+    },
+    {
+        "customer_name": "Michael",
+        "customer_address": "54 Radbourne Crescent",
+        "customer_phone": "01010101010",
+        "courier": "",
+        "time_ordered": "Thu Jul 10 00:45:37 2025",
+        "status": "preparing"
+    }
+]

@@ -1,0 +1,21 @@
+
+services:
+  db:
+    image: docker.io/postgres:latest
+    container_name: my-postgres
+    ports:
+      - "5432:5432"
+    environment:
+      - POSTGRES_PASSWORD=mysecretpassword
+      # volume folder is used to persist my database, even after container is closed down
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+  adminer:
+    image: docker.io/adminer
+    container_name: adminer
+    restart: always
+    ports:
+      - 8080:8080
+      # volume folder defined as 'pgdata'
+volumes:
+  pgdata:

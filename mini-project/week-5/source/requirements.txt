@@ -1,0 +1,2 @@
+psycopg2-binary # needed for PostgreSQL database access
+python-dotenv # needed to load environment variables from .env file
