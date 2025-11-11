@@ -5,6 +5,7 @@ A progressive 6-week learning project demonstrating full-stack development of a 
 ## Table of Contents
 
 - [Project Overview](#-project-overview)
+- [Client Requirements](#-client-requirements)
 - [Quick Start](#-quick-start)
 - [Weekly Development](#-weekly-development)
 - [How to Run](#-how-to-run)
@@ -27,10 +28,42 @@ The project demonstrates **progressive skill development**, starting with basic 
 
 ---
 
-## 🚀 Quick Start
+## � Client Requirements
+
+This project was built with **iterative, client-driven development** in mind—simulating a real-world scenario where requirements evolve over time.
+
+### Week 1-2: MVP (Minimum Viable Product)
+- ✅ Create, view, update, and delete **products**
+- ✅ Create, view, update, and delete **orders**
+- ✅ Simple menu-based CLI interface
+- **Challenge**: Organizing data in memory without persistence
+
+### Week 3: Expanding Features
+- ✅ Add **couriers** management system
+- ✅ Persist products and courier data to `.txt` files
+- ✅ Update order status (preparing → out-for-delivery → completed)
+- **Challenge**: File I/O and error handling for data persistence
+
+### Week 4: Data Format Upgrade
+- ✅ Migrate all data to `.csv` format for structured persistence
+- ✅ Support filtering orders by **courier** or **status**
+- ✅ Refactor existing code to handle new data format
+- **Challenge**: Data migration and maintaining backward compatibility
+
+### Week 5-6: Enterprise-Grade Solution
+- ✅ Integrate **PostgreSQL database** for robust data persistence
+- ✅ Normalize data models (products, couriers, orders tables)
+- ✅ Implement proper environment variable configuration
+- ✅ Add unit tests for code reliability
+- ✅ Full CRUD operations with database transactions
+- **Challenge**: SQL database design, Docker containerization, testing
+
+---
+
+## �🚀 Quick Start
 
 ### Prerequisites
-- Python 3.8+
+- Python 3.8+ (Not neccessary but recommended)
 - Docker & Docker Compose (for Week 5-6)
 - pip
 
